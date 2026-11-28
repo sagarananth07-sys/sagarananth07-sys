@@ -12,8 +12,11 @@
 - HTML
 - CSS
 - JavaScript
+- DBMS
 - SQL
 - Git & GitHub
+- Video Editing
+- 
 
 ### Currently Learning
 - Git and GitHub
